@@ -55,5 +55,16 @@
                <p class="kucukmetin">Tüm hakları saklıdır.</p>
         </footer>
        </div>
+       <div id="beni-tani" style="margin:20px auto; max-width:500px; padding:12px; border:1px solid #ccc;">
+         <strong>Beni Tanı</strong><br>
+         <input id="soru-input" placeholder="Örn: hazırlık puanı veya projeler">
+         <button onclick="soruSor()">Sor</button>
+         <div style="margin-top:8px;">
+         <button type="button" onclick="hizliSor('java')">Java</button>
+         <button type="button" onclick="hizliSor('projeler')">Projeler</button>
+         <button type="button" onclick="hizliSor('hazırlık')">Hazırlık Puanı</button>
+         <p id="asistan-cevap"></p>
+       </div>
+       <script src="asistan.js"></script>
     </body>
 </html>
